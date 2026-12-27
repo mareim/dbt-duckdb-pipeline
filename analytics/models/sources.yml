@@ -4,4 +4,4 @@ sources:
       - name: job_postings
         description: one row per job posting scrape... 
         config:
-           external_location: '../data/raw/raw_job_postings_*.parquet'
+           external_location: 'data/raw/raw_job_postings_*.parquet'
