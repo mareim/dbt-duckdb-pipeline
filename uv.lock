@@ -310,32 +310,6 @@ wheels = [
 ]
 
 [[package]]
-name = "dbt"
-version = "1.0.0.40.21"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version < '3.10'",
-]
-dependencies = [
-    { name = "setuptools" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/2a/8c/2175cb3b026404e5894d70202511d5a350b070353754d9e4a7c612f2a50c/dbt-1.0.0.40.21.tar.gz", hash = "sha256:41c977018d6c40fdf6d22a673706fe60ed170afebafd9486cba0dd3af2ad7a0f", size = 3563, upload-time = "2026-08-27T18:50:45.957Z" }
-
-[[package]]
-name = "dbt"
-version = "2.0.20"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.12'",
-    "python_full_version == '3.11.*'",
-    "python_full_version == '3.10.*'",
-]
-dependencies = [
-    { name = "mashumaro", extra = ["msgpack"] },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/69/d2/bab77a03410ac5d42a6d119a3ca5c2e84fa7363620c84c87e0daa842c841/dbt-2.0.20.tar.gz", hash = "sha256:ed03b317835f0ea1cecaa2d48f9d8c911affe4d6e5ae24d3041a3a267bac0442", size = 3332, upload-time = "2026-12-15T00:16:12.273Z" }
-
-[[package]]
 name = "dbt-adapters"
 version = "1.17.3"
 source = { registry = "https://pypi.org/simple" }
@@ -506,15 +480,12 @@ name = "dbt-duckdb-pipeline"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "dbt", version = "1.0.0.40.21", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
-    { name = "dbt", version = "2.0.20", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
     { name = "dbt-core" },
     { name = "dbt-duckdb" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "dbt", specifier = ">=1.0.0.40.21" },
     { name = "dbt-core", specifier = ">=1.10,<1.11" },
     { name = "dbt-duckdb", specifier = ">=1.10,<1.11" },
 ]
@@ -2574,15 +2545,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/33/cd/e84a83f19017c76e0dfbbabb9cdb93e2cf2b0e2cb212b4ab2b0647ea7b99/rpds_py-2026.12.2-pp312-pypy312_pp81-manylinux_2_28_i686.whl", hash = "sha256:b77b4fe7b50ebc8c4c312be74123121220ab80070f3071cc5d15fbf60c2f4313", size = 408035, upload-time = "2026-12-24T20:38:37.669Z" },
     { url = "https://files.pythonhosted.org/packages/33/8b/5d716bac36ae9affef61cb1aa102c0afdf73809bf63ff51ca0dd297097c4/rpds_py-2026.12.2-pp312-pypy312_pp81-manylinux_2_28_x86_64.whl", hash = "sha256:a4cf7ad0bfc3a08da02671ac42611b54146c7c7b3112f3b1e874e7f811a1de7d", size = 377954, upload-time = "2026-12-24T20:38:39.433Z" },
     { url = "https://files.pythonhosted.org/packages/0e/50/15e7f99daf7a5e53c59b36e60e129ef5964ae5653c147a1a0aa21864430c/rpds_py-2026.12.2-pp312-pypy312_pp81-win_amd64.whl", hash = "sha256:24cc9c3d3b82dbdb76f6ffa7755bfa8713763da69a099be2d467cbcaaca52190", size = 240662, upload-time = "2026-12-24T20:38:40.699Z" },
-]
-
-[[package]]
-name = "setuptools"
-version = "82.0.1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4f/db/cfac1baf10650ab4d1c111714410d2fbb77ac5a616db26775db562c8fab2/setuptools-82.0.1.tar.gz", hash = "sha256:7d872682c5d01cfde07da7bccc7b65469d3dca203318515ada1de5eda35efbf9", size = 1152316, upload-time = "2026-03-09T12:47:17.221Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/9d/76/f789f7a86709c6b087c5a2f52f911838cad707cc613162401badc665acfe/setuptools-82.0.1-py3-none-any.whl", hash = "sha256:a59e362652f08dcd477c78bb6e7bd9d80a7995bc73ce773050228a348ce2e5bb", size = 1006223, upload-time = "2026-03-09T12:47:15.026Z" },
 ]
 
 [[package]]
