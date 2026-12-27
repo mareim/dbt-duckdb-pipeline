@@ -1,0 +1,8 @@
+analytics:
+    target: prod
+    outputs:
+      prod:
+        type: duckdb
+        path: /Users/mahmoudmarei/Documents/dbt-duckdb-pipeline/data/prod.duckdb
+        threads: 4
+      
