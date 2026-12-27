@@ -3,6 +3,6 @@ analytics:
     outputs:
       prod:
         type: duckdb
-        path: /Users/mahmoudmarei/Documents/dbt-duckdb-pipeline/data/prod.duckdb
+        path: data/prod.duckdb
         threads: 4
       
